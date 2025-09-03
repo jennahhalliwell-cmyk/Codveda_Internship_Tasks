@@ -1,0 +1,2 @@
+Hello Codveda
+This is my test file for the word counter task.
